@@ -49,10 +49,12 @@ explains it?
 
 ![China's stroke deaths rising while the age-standardised rate falls](images/01_stroke_paradox.png)
 
-**What the first chart shows.** The bars are total stroke deaths; the line is the age-standardised
-death rate. The two move in opposite directions, and both are correct — the rate measures
-individual risk under a fixed age structure, while the count measures burden across the real
-population.
+**What the first chart shows.** The upper panel counts total stroke deaths; the lower panel plots
+the age-standardised death rate, on a shared year axis. The two move in opposite directions, and
+both are correct — the rate measures individual risk under a fixed age structure, while the count
+measures burden across the real population. They are stacked rather than overlaid on two y-axes,
+because a twin axis makes the two series appear to cross wherever their arbitrary limits happen
+to meet, and that crossing reads as an event in the data.
 
 ![Growth in China's 65+ population versus every younger age band](images/02_ageing_mechanism.png)
 
@@ -133,7 +135,7 @@ came out of that test, and each change is a separate commit.
 
 | What was tested | What the reviewer found | What changed | Commit |
 |:--|:--|:--|:--|
-| Can a reader state the finding after reading the page? | Purpose and limitation came through, but the finding was paraphrased as "stroke is declining in China" — the opposite of the paradox. The chart appeared before any statement of the result. | A bolded one-line takeaway now precedes the chart, so the reader holds the finding while looking at a dual-axis figure that could be read backwards. | `93be76d` |
+| Can a reader state the finding after reading the page? | Purpose and limitation came through, but the finding was paraphrased as "stroke is declining in China" — the opposite of the paradox. The chart appeared before any statement of the result. | A bolded one-line takeaway now precedes the chart, so the reader holds the finding while looking at a figure whose two series could otherwise be read backwards. | `93be76d` |
 | Is the introduction doing work? | The process-engineering sentence competed with the project and connected to nothing else on the page. | The introduction was cut to one claim: bioengineering background, moving into medical image analysis. | `d530a49` |
 | Does the site actually render? | Published successfully, but with no CSS at all — a repository without `_config.yml` gets no theme from Jekyll. | Added `_config.yml` with `jekyll-theme-minimal`, title and description, plus an explicit layout in `index.md`. | `434d246` |
 
