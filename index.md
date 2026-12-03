@@ -39,8 +39,8 @@ re-run from a fresh clone.
 ### 1. The Chinese Stroke Paradox: More Deaths Despite Lower Risk
 
 > **In one line.** China's age-standardised stroke *rate* fell by 37% between 2000 and 2021,
-> while the *number* of stroke deaths rose by 34% — the gap is population ageing, not a
-> contradiction in the data.
+> while the *number* of stroke deaths rose by 34%. The rise is not a contradiction: an older
+> population (×1.89) outweighed a real fall in risk per person (×0.63).
 
 **Research question.** China's age-standardised stroke death rate fell by 37.2% between 2000 and
 2021, yet the total number of stroke deaths rose by 33.6% over the same period. Can this apparent
@@ -58,19 +58,25 @@ population.
 
 **What the second chart shows.** The 65+ population more than doubled (+111.4%) while every
 younger band shrank. That is the mechanism connecting the two headline figures: deaths grew by
-33.6%, which is *above* total population growth of 12.4% but *below* growth of the 65+ group,
-so the rise is consistent with ageing pushing deaths up while genuine age-specific risk pushed
-them down.
+33.6%, which is *above* total population growth of 12.4% but *below* growth of the 65+ group.
 
-**Status.** Completed. The main open limitation is that the ageing explanation is an indirect
-comparison rather than a formal demographic decomposition, because age-specific death counts are
-not included in the public files used here. Fixing that needs WHO age-disaggregated deaths, and
-it is the first thing I would do next.
+![Waterfall: population growth and ageing push deaths up, falling risk pulls them down](images/02b_stroke_decomposition.png)
+
+**What the third chart shows.** The comparison above brackets the answer; this one pins it down.
+Deaths are population × crude rate, and the crude rate is the age-standardised rate times the
+ratio between the two, so the change is a product of three measured multipliers: population
+×1.124, ageing ×1.894, risk ×0.628. They compose exactly to ×1.336, the observed +33.6%. In
+millions: population adds 0.23, ageing adds 1.90, falling risk removes 1.50, ending at 2.53.
+
+**Status.** Completed. The split is arithmetic rather than causal — the ageing multiplier is a
+residual, so it absorbs the age structure and anything else separating the two rates. Turning it
+into a Kitagawa or Arriaga decomposition needs stroke deaths by age band, which the public files
+do not contain; that is the first thing I would do next.
 
 **Repository.** [Macau-litianhao/data-science-project](https://github.com/Macau-litianhao/data-science-project)
-— the executed notebook, four public CSV files under CC BY 4.0 with a column dictionary, both
-figures, an MIT licence for the code, and a reproducibility check listing the exact values a
-re-run must produce.
+— the executed notebook, four public CSV files under CC BY 4.0 with a column dictionary and
+SHA-256 checksums, three figures, an MIT licence for the code, a `CITATION.cff`, and a
+reproducibility check listing the exact values a re-run must produce.
 
 ### 2. US Domestic Flight Delay Drivers
 

@@ -39,6 +39,7 @@ Source of my data science portfolio site, published with GitHub Pages.
 |:--|:--|
 | `01_stroke_paradox.png` | `figures/01_stroke_paradox.png` in data-science-project |
 | `02_ageing_mechanism.png` | `figures/02_ageing_mechanism.png` in data-science-project |
+| `02b_stroke_decomposition.png` | `figures/03_decomposition.png` in data-science-project |
 | `03_flight_delay_causes.png` | `figures/fig01_cause_waffle.png` in the Assignment 02 analysis |
 | `04_flight_delay_dashboard.png` | `figures/fig15_dashboard_full.png` in the Assignment 02 analysis |
 
