@@ -18,7 +18,7 @@ Source of my data science portfolio site, published with GitHub Pages.
 |:--|:--|
 | Introduction | One paragraph: who I am and what the site is for |
 | Technical skills | Table of languages, analysis, visualisation and engineering skills |
-| Projects | Two project entries, each with title, research question, figures, findings, limitation, status and repository link |
+| Projects | Two project entries, each with title, research question, approach, figures, findings, limitation, status and repository link |
 | Peer feedback and revision | What a classmate tested, what they found, and the commit that fixed it |
 | How this site is built | Hosting, structure and the rule that every figure comes from the notebook |
 | Coursework | The two courses the work belongs to |
